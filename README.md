@@ -1,4 +1,4 @@
-# Mini Seller Console
+# Leads Manager
 
 A lightweight React application for managing leads and converting them to opportunities. Built with React, TypeScript, and TailwindCSS.
 
