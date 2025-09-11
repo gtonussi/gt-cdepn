@@ -12,7 +12,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseClasses =
-    "font-medium rounded-lg focus:ring-2 focus:outline-none transition-colors";
+    "font-medium rounded-lg focus:ring-2 focus:outline-none transition-colors flex items-center justify-center";
 
   const variantClasses = {
     primary: "bg-blue-600 hover:bg-blue-700 text-white focus:ring-blue-500",

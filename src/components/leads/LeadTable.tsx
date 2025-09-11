@@ -1,5 +1,4 @@
 import React from "react";
-import { ChevronRight } from "lucide-react";
 import type { Lead } from "../../types";
 import { getStatusColor, getScoreColor } from "../../utils";
 
@@ -41,7 +40,6 @@ export const LeadTable: React.FC<LeadTableProps> = ({ leads, onLeadClick }) => {
               <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                 Status
               </th>
-              <th className="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider"></th>
             </tr>
           </thead>
           <tbody className="bg-white divide-y divide-gray-200">
@@ -82,9 +80,6 @@ export const LeadTable: React.FC<LeadTableProps> = ({ leads, onLeadClick }) => {
                   >
                     {lead.status}
                   </span>
-                </td>
-                <td className="px-6 py-4 whitespace-nowrap text-right">
-                  <ChevronRight className="w-5 h-5 text-gray-400" />
                 </td>
               </tr>
             ))}

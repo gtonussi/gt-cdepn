@@ -90,11 +90,11 @@ function App() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-gray-900 mb-2">
-            Mini Seller Console
+            Leads Manager
           </h1>
           <p className="text-gray-600">
             Manage leads and convert them to opportunities
@@ -149,19 +149,19 @@ function App() {
 
         {/* Main Content */}
         <div className="grid grid-cols-1 xl:grid-cols-3 gap-8">
-          {/* Leads Table */}
-          <div className="xl:col-span-2">
+          {/* Opportunities - shows first on mobile */}
+          <div className="xl:col-span-1 order-1 xl:order-2">
+            <OpportunityTable opportunities={opportunities} />
+          </div>
+
+          {/* Leads Table - shows second on mobile */}
+          <div className="xl:col-span-2 order-2 xl:order-1">
             <div className="mb-4">
               <h2 className="text-xl font-semibold text-gray-900">
                 Leads ({filteredLeads.length})
               </h2>
             </div>
             <LeadTable leads={filteredLeads} onLeadClick={handleLeadClick} />
-          </div>
-
-          {/* Opportunities */}
-          <div className="xl:col-span-1">
-            <OpportunityTable opportunities={opportunities} />
           </div>
         </div>
       </div>
