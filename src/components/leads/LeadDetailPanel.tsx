@@ -47,16 +47,46 @@ export const LeadDetailPanel: React.FC<LeadDetailPanelProps> = ({
   if (!isOpen || !lead) return null;
 
   const handleInputChange = (field: keyof Lead, value: string) => {
-    setEditedLead((prev) => ({ ...prev, [field]: value }));
+    let processedValue: string | number = value;
+
+    // Convert score to number
+    if (field === "score") {
+      const numValue = parseInt(value, 10);
+      processedValue = isNaN(numValue)
+        ? 0
+        : Math.min(Math.max(numValue, 0), 100);
+    }
+
+    setEditedLead((prev) => ({ ...prev, [field]: processedValue }));
     setError(null);
   };
 
   const handleSave = async () => {
     if (!lead) return;
 
-    // Validate email if it's being edited
-    if (editedLead.email && !validateEmail(editedLead.email)) {
+    // Validate required fields
+    const currentName = editedLead.name ?? lead.name;
+    const currentCompany = editedLead.company ?? lead.company;
+    const currentEmail = editedLead.email ?? lead.email;
+    const currentScore = editedLead.score ?? lead.score;
+
+    if (!currentName.trim()) {
+      setError("Lead name is required");
+      return;
+    }
+
+    if (!currentCompany.trim()) {
+      setError("Company name is required");
+      return;
+    }
+
+    if (!validateEmail(currentEmail)) {
       setError("Please enter a valid email address");
+      return;
+    }
+
+    if (currentScore < 0 || currentScore > 100) {
+      setError("Score must be between 0 and 100");
       return;
     }
 
@@ -126,35 +156,93 @@ export const LeadDetailPanel: React.FC<LeadDetailPanelProps> = ({
                 <div className="px-6 py-4 space-y-6">
                   {/* Basic Info */}
                   <div className="space-y-4">
-                    <div>
-                      <h3 className="text-lg font-medium text-gray-900 mb-2">
-                        {lead.name}
-                      </h3>
-                      <p className="text-sm text-gray-600">{lead.company}</p>
-                      <p className="text-xs text-gray-500 mt-1">
-                        ID: {lead.id}
-                      </p>
-                    </div>
-
-                    <div className="grid grid-cols-2 gap-4">
-                      <div>
-                        <span className="text-sm font-medium text-gray-700">
-                          Source:
-                        </span>
-                        <p className="text-sm text-gray-900">{lead.source}</p>
+                    {isEditing ? (
+                      <div className="space-y-4">
+                        <Input
+                          label="Lead Name"
+                          value={editedLead.name ?? lead.name}
+                          onChange={(e) =>
+                            handleInputChange("name", e.target.value)
+                          }
+                          placeholder="Enter lead name..."
+                        />
+                        <Input
+                          label="Company"
+                          value={editedLead.company ?? lead.company}
+                          onChange={(e) =>
+                            handleInputChange("company", e.target.value)
+                          }
+                          placeholder="Enter company name..."
+                        />
+                        <p className="text-xs text-gray-500">ID: {lead.id}</p>
                       </div>
+                    ) : (
                       <div>
-                        <span className="text-sm font-medium text-gray-700">
-                          Score:
-                        </span>
-                        <p
-                          className={`text-sm font-medium ${getScoreColor(
-                            lead.score
-                          )}`}
-                        >
-                          {lead.score}
+                        <h3 className="text-lg font-medium text-gray-900 mb-2">
+                          {editedLead.name ?? lead.name}
+                        </h3>
+                        <p className="text-sm text-gray-600">
+                          {editedLead.company ?? lead.company}
+                        </p>
+                        <p className="text-xs text-gray-500 mt-1">
+                          ID: {lead.id}
                         </p>
                       </div>
+                    )}
+
+                    <div className="grid grid-cols-2 gap-4">
+                      {isEditing ? (
+                        <>
+                          <Select
+                            label="Source"
+                            options={[
+                              { value: "Website", label: "Website" },
+                              { value: "Referral", label: "Referral" },
+                              { value: "LinkedIn", label: "LinkedIn" },
+                              { value: "Cold Call", label: "Cold Call" },
+                              { value: "Trade Show", label: "Trade Show" },
+                            ]}
+                            value={editedLead.source ?? lead.source}
+                            onChange={(e) =>
+                              handleInputChange("source", e.target.value)
+                            }
+                          />
+                          <Input
+                            label="Score (0-100)"
+                            type="number"
+                            min="0"
+                            max="100"
+                            value={(editedLead.score ?? lead.score).toString()}
+                            onChange={(e) =>
+                              handleInputChange("score", e.target.value)
+                            }
+                            placeholder="0-100"
+                          />
+                        </>
+                      ) : (
+                        <>
+                          <div>
+                            <span className="text-sm font-medium text-gray-700">
+                              Source:
+                            </span>
+                            <p className="text-sm text-gray-900">
+                              {editedLead.source ?? lead.source}
+                            </p>
+                          </div>
+                          <div>
+                            <span className="text-sm font-medium text-gray-700">
+                              Score:
+                            </span>
+                            <p
+                              className={`text-sm font-medium ${getScoreColor(
+                                editedLead.score ?? lead.score
+                              )}`}
+                            >
+                              {editedLead.score ?? lead.score}
+                            </p>
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
 
