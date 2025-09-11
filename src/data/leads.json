@@ -133,5 +133,950 @@
     "source": "Trade Show",
     "score": 87,
     "status": "qualified"
+  },
+  {
+    "id": "L016",
+    "name": "Anna Rodriguez",
+    "company": "Cloud Systems",
+    "email": "anna.rodriguez@cloudsystems.com",
+    "source": "Website",
+    "score": 79,
+    "status": "new"
+  },
+  {
+    "id": "L017",
+    "name": "Thomas Baker",
+    "company": "Digital Marketing",
+    "email": "thomas.baker@digitalmarketing.com",
+    "source": "LinkedIn",
+    "score": 86,
+    "status": "qualified"
+  },
+  {
+    "id": "L018",
+    "name": "Jessica Williams",
+    "company": "AI Innovations",
+    "email": "jessica.williams@aiinnovations.com",
+    "source": "Referral",
+    "score": 95,
+    "status": "qualified"
+  },
+  {
+    "id": "L019",
+    "name": "Daniel Martinez",
+    "company": "Green Energy Co",
+    "email": "daniel.martinez@greenenergy.com",
+    "source": "Cold Call",
+    "score": 72,
+    "status": "contacted"
+  },
+  {
+    "id": "L020",
+    "name": "Laura Thompson",
+    "company": "Medical Devices",
+    "email": "laura.thompson@medicaldevices.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "new"
+  },
+  {
+    "id": "L021",
+    "name": "Peter Jackson",
+    "company": "Construction Plus",
+    "email": "peter.jackson@constructionplus.com",
+    "source": "Website",
+    "score": 68,
+    "status": "contacted"
+  },
+  {
+    "id": "L022",
+    "name": "Nicole Davis",
+    "company": "Fashion Forward",
+    "email": "nicole.davis@fashionforward.com",
+    "source": "LinkedIn",
+    "score": 84,
+    "status": "new"
+  },
+  {
+    "id": "L023",
+    "name": "Ryan Clark",
+    "company": "Food Tech",
+    "email": "ryan.clark@foodtech.com",
+    "source": "Referral",
+    "score": 77,
+    "status": "qualified"
+  },
+  {
+    "id": "L024",
+    "name": "Stephanie Lewis",
+    "company": "Legal Services",
+    "email": "stephanie.lewis@legalservices.com",
+    "source": "Cold Call",
+    "score": 69,
+    "status": "contacted"
+  },
+  {
+    "id": "L025",
+    "name": "Matthew Hall",
+    "company": "Sports Equipment",
+    "email": "matthew.hall@sportsequipment.com",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "new"
+  },
+  {
+    "id": "L026",
+    "name": "Catherine Young",
+    "company": "Travel Solutions",
+    "email": "catherine.young@travelsolutions.com",
+    "source": "Website",
+    "score": 90,
+    "status": "qualified"
+  },
+  {
+    "id": "L027",
+    "name": "Andrew King",
+    "company": "Logistics Pro",
+    "email": "andrew.king@logisticspro.com",
+    "source": "LinkedIn",
+    "score": 75,
+    "status": "new"
+  },
+  {
+    "id": "L028",
+    "name": "Melissa Wright",
+    "company": "Event Planning",
+    "email": "melissa.wright@eventplanning.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L029",
+    "name": "Jonathan Scott",
+    "company": "Insurance Group",
+    "email": "jonathan.scott@insurancegroup.com",
+    "source": "Cold Call",
+    "score": 66,
+    "status": "contacted"
+  },
+  {
+    "id": "L030",
+    "name": "Samantha Green",
+    "company": "Renewable Tech",
+    "email": "samantha.green@renewabletech.com",
+    "source": "Trade Show",
+    "score": 92,
+    "status": "qualified"
+  },
+  {
+    "id": "L031",
+    "name": "Brandon Adams",
+    "company": "Mobile Apps Co",
+    "email": "brandon.adams@mobileapps.com",
+    "source": "Website",
+    "score": 74,
+    "status": "new"
+  },
+  {
+    "id": "L032",
+    "name": "Victoria Nelson",
+    "company": "Beauty Products",
+    "email": "victoria.nelson@beautyproducts.com",
+    "source": "LinkedIn",
+    "score": 80,
+    "status": "contacted"
+  },
+  {
+    "id": "L033",
+    "name": "Justin Carter",
+    "company": "Gaming Studio",
+    "email": "justin.carter@gamingstudio.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "new"
+  },
+  {
+    "id": "L034",
+    "name": "Brittany Mitchell",
+    "company": "Pet Care Plus",
+    "email": "brittany.mitchell@petcareplus.com",
+    "source": "Cold Call",
+    "score": 71,
+    "status": "qualified"
+  },
+  {
+    "id": "L035",
+    "name": "Gregory Perez",
+    "company": "Auto Solutions",
+    "email": "gregory.perez@autosolutions.com",
+    "source": "Trade Show",
+    "score": 78,
+    "status": "contacted"
+  },
+  {
+    "id": "L036",
+    "name": "Kimberly Roberts",
+    "company": "Home Services",
+    "email": "kimberly.roberts@homeservices.com",
+    "source": "Website",
+    "score": 85,
+    "status": "new"
+  },
+  {
+    "id": "L037",
+    "name": "Tyler Turner",
+    "company": "Fitness First",
+    "email": "tyler.turner@fitnessfirst.com",
+    "source": "LinkedIn",
+    "score": 73,
+    "status": "qualified"
+  },
+  {
+    "id": "L038",
+    "name": "Crystal Phillips",
+    "company": "Interior Design",
+    "email": "crystal.phillips@interiordesign.com",
+    "source": "Referral",
+    "score": 89,
+    "status": "qualified"
+  },
+  {
+    "id": "L039",
+    "name": "Sean Campbell",
+    "company": "Photography Pro",
+    "email": "sean.campbell@photographypro.com",
+    "source": "Cold Call",
+    "score": 67,
+    "status": "contacted"
+  },
+  {
+    "id": "L040",
+    "name": "Denise Parker",
+    "company": "Marketing Hub",
+    "email": "denise.parker@marketinghub.com",
+    "source": "Trade Show",
+    "score": 82,
+    "status": "new"
+  },
+  {
+    "id": "L041",
+    "name": "Jacob Evans",
+    "company": "Web Design Co",
+    "email": "jacob.evans@webdesign.com",
+    "source": "Website",
+    "score": 76,
+    "status": "qualified"
+  },
+  {
+    "id": "L042",
+    "name": "Vanessa Edwards",
+    "company": "Data Analytics",
+    "email": "vanessa.edwards@dataanalytics.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "qualified"
+  },
+  {
+    "id": "L043",
+    "name": "Nathan Collins",
+    "company": "Robotics Inc",
+    "email": "nathan.collins@robotics.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "new"
+  },
+  {
+    "id": "L044",
+    "name": "Tiffany Stewart",
+    "company": "Fashion Tech",
+    "email": "tiffany.stewart@fashiontech.com",
+    "source": "Cold Call",
+    "score": 70,
+    "status": "contacted"
+  },
+  {
+    "id": "L045",
+    "name": "Aaron Sanchez",
+    "company": "Music Production",
+    "email": "aaron.sanchez@musicproduction.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "qualified"
+  },
+  {
+    "id": "L046",
+    "name": "Heather Morris",
+    "company": "Educational Tech",
+    "email": "heather.morris@educationaltech.com",
+    "source": "Website",
+    "score": 79,
+    "status": "new"
+  },
+  {
+    "id": "L047",
+    "name": "Carl Reed",
+    "company": "Supply Chain",
+    "email": "carl.reed@supplychain.com",
+    "source": "LinkedIn",
+    "score": 77,
+    "status": "contacted"
+  },
+  {
+    "id": "L048",
+    "name": "Monica Cook",
+    "company": "Food Service",
+    "email": "monica.cook@foodservice.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L049",
+    "name": "Douglas Bell",
+    "company": "Energy Systems",
+    "email": "douglas.bell@energysystems.com",
+    "source": "Cold Call",
+    "score": 65,
+    "status": "new"
+  },
+  {
+    "id": "L050",
+    "name": "Cheryl Murphy",
+    "company": "Health Tech",
+    "email": "cheryl.murphy@healthtech.com",
+    "source": "Trade Show",
+    "score": 93,
+    "status": "qualified"
+  },
+  {
+    "id": "L051",
+    "name": "Eugene Bailey",
+    "company": "Security Pro",
+    "email": "eugene.bailey@securitypro.com",
+    "source": "Website",
+    "score": 72,
+    "status": "contacted"
+  },
+  {
+    "id": "L052",
+    "name": "Gloria Rivera",
+    "company": "Clean Energy",
+    "email": "gloria.rivera@cleanenergy.com",
+    "source": "LinkedIn",
+    "score": 81,
+    "status": "new"
+  },
+  {
+    "id": "L053",
+    "name": "Ralph Cooper",
+    "company": "Manufacturing Plus",
+    "email": "ralph.cooper@manufacturingplus.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "qualified"
+  },
+  {
+    "id": "L054",
+    "name": "Frances Richardson",
+    "company": "Textile Co",
+    "email": "frances.richardson@textile.com",
+    "source": "Cold Call",
+    "score": 68,
+    "status": "contacted"
+  },
+  {
+    "id": "L055",
+    "name": "Albert Cox",
+    "company": "Aviation Tech",
+    "email": "albert.cox@aviationtech.com",
+    "source": "Trade Show",
+    "score": 87,
+    "status": "new"
+  },
+  {
+    "id": "L056",
+    "name": "Teresa Ward",
+    "company": "HR Solutions",
+    "email": "teresa.ward@hrsolutions.com",
+    "source": "Website",
+    "score": 74,
+    "status": "qualified"
+  },
+  {
+    "id": "L057",
+    "name": "Willie Torres",
+    "company": "Printing Services",
+    "email": "willie.torres@printingservices.com",
+    "source": "LinkedIn",
+    "score": 66,
+    "status": "contacted"
+  },
+  {
+    "id": "L058",
+    "name": "Beverly Peterson",
+    "company": "Packaging Co",
+    "email": "beverly.peterson@packaging.com",
+    "source": "Referral",
+    "score": 83,
+    "status": "new"
+  },
+  {
+    "id": "L059",
+    "name": "Victor Gray",
+    "company": "Software Plus",
+    "email": "victor.gray@softwareplus.com",
+    "source": "Cold Call",
+    "score": 90,
+    "status": "qualified"
+  },
+  {
+    "id": "L060",
+    "name": "Marie Ramirez",
+    "company": "Cloud Computing",
+    "email": "marie.ramirez@cloudcomputing.com",
+    "source": "Trade Show",
+    "score": 78,
+    "status": "contacted"
+  },
+  {
+    "id": "L061",
+    "name": "Gerald James",
+    "company": "Network Solutions",
+    "email": "gerald.james@networksolutions.com",
+    "source": "Website",
+    "score": 75,
+    "status": "new"
+  },
+  {
+    "id": "L062",
+    "name": "Judith Watson",
+    "company": "Consulting Pro",
+    "email": "judith.watson@consultingpro.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "qualified"
+  },
+  {
+    "id": "L063",
+    "name": "Harold Brooks",
+    "company": "Investment Group",
+    "email": "harold.brooks@investmentgroup.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "qualified"
+  },
+  {
+    "id": "L064",
+    "name": "Jacqueline Kelly",
+    "company": "Marketing Solutions",
+    "email": "jacqueline.kelly@marketingsolutions.com",
+    "source": "Cold Call",
+    "score": 71,
+    "status": "contacted"
+  },
+  {
+    "id": "L065",
+    "name": "Ernest Sanders",
+    "company": "Tech Innovations",
+    "email": "ernest.sanders@techinnovations.com",
+    "source": "Trade Show",
+    "score": 92,
+    "status": "new"
+  },
+  {
+    "id": "L066",
+    "name": "Julie Price",
+    "company": "Digital Solutions",
+    "email": "julie.price@digitalsolutions.com",
+    "source": "Website",
+    "score": 80,
+    "status": "qualified"
+  },
+  {
+    "id": "L067",
+    "name": "Wayne Bennett",
+    "company": "Business Services",
+    "email": "wayne.bennett@businessservices.com",
+    "source": "LinkedIn",
+    "score": 73,
+    "status": "contacted"
+  },
+  {
+    "id": "L068",
+    "name": "Katherine Wood",
+    "company": "E-commerce Plus",
+    "email": "katherine.wood@ecommerceplus.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L069",
+    "name": "Louis Barnes",
+    "company": "Mobile Solutions",
+    "email": "louis.barnes@mobilesolutions.com",
+    "source": "Cold Call",
+    "score": 67,
+    "status": "new"
+  },
+  {
+    "id": "L070",
+    "name": "Amy Ross",
+    "company": "Innovation Lab",
+    "email": "amy.ross@innovationlab.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "contacted"
+  },
+  {
+    "id": "L071",
+    "name": "Roy Henderson",
+    "company": "Development Co",
+    "email": "roy.henderson@development.com",
+    "source": "Website",
+    "score": 76,
+    "status": "qualified"
+  },
+  {
+    "id": "L072",
+    "name": "Donna Coleman",
+    "company": "Analytics Pro",
+    "email": "donna.coleman@analyticspro.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "qualified"
+  },
+  {
+    "id": "L073",
+    "name": "Lawrence Jenkins",
+    "company": "Automation Inc",
+    "email": "lawrence.jenkins@automation.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "new"
+  },
+  {
+    "id": "L074",
+    "name": "Janet Perry",
+    "company": "Strategy Group",
+    "email": "janet.perry@strategygroup.com",
+    "source": "Cold Call",
+    "score": 69,
+    "status": "contacted"
+  },
+  {
+    "id": "L075",
+    "name": "Arthur Powell",
+    "company": "Engineering Plus",
+    "email": "arthur.powell@engineeringplus.com",
+    "source": "Trade Show",
+    "score": 87,
+    "status": "qualified"
+  },
+  {
+    "id": "L076",
+    "name": "Kathryn Long",
+    "company": "Design Pro",
+    "email": "kathryn.long@designpro.com",
+    "source": "Website",
+    "score": 82,
+    "status": "new"
+  },
+  {
+    "id": "L077",
+    "name": "Billy Hughes",
+    "company": "Media Solutions",
+    "email": "billy.hughes@mediasolutions.com",
+    "source": "LinkedIn",
+    "score": 74,
+    "status": "contacted"
+  },
+  {
+    "id": "L078",
+    "name": "Diane Flores",
+    "company": "Content Creation",
+    "email": "diane.flores@contentcreation.com",
+    "source": "Referral",
+    "score": 89,
+    "status": "qualified"
+  },
+  {
+    "id": "L079",
+    "name": "Russell Washington",
+    "company": "Project Management",
+    "email": "russell.washington@projectmanagement.com",
+    "source": "Cold Call",
+    "score": 66,
+    "status": "new"
+  },
+  {
+    "id": "L080",
+    "name": "Alice Butler",
+    "company": "Quality Assurance",
+    "email": "alice.butler@qualityassurance.com",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "contacted"
+  },
+  {
+    "id": "L081",
+    "name": "Philip Simmons",
+    "company": "Support Services",
+    "email": "philip.simmons@supportservices.com",
+    "source": "Website",
+    "score": 77,
+    "status": "qualified"
+  },
+  {
+    "id": "L082",
+    "name": "Joyce Foster",
+    "company": "Research Lab",
+    "email": "joyce.foster@researchlab.com",
+    "source": "LinkedIn",
+    "score": 90,
+    "status": "qualified"
+  },
+  {
+    "id": "L083",
+    "name": "Samuel Gonzales",
+    "company": "Testing Solutions",
+    "email": "samuel.gonzales@testingsolutions.com",
+    "source": "Referral",
+    "score": 81,
+    "status": "new"
+  },
+  {
+    "id": "L084",
+    "name": "Ann Bryant",
+    "company": "Training Center",
+    "email": "ann.bryant@trainingcenter.com",
+    "source": "Cold Call",
+    "score": 72,
+    "status": "contacted"
+  },
+  {
+    "id": "L085",
+    "name": "Frank Alexander",
+    "company": "Operations Plus",
+    "email": "frank.alexander@operationsplus.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L086",
+    "name": "Shirley Russell",
+    "company": "Planning Services",
+    "email": "shirley.russell@planningservices.com",
+    "source": "Website",
+    "score": 75,
+    "status": "new"
+  },
+  {
+    "id": "L087",
+    "name": "Joe Griffin",
+    "company": "Maintenance Co",
+    "email": "joe.griffin@maintenance.com",
+    "source": "LinkedIn",
+    "score": 68,
+    "status": "contacted"
+  },
+  {
+    "id": "L088",
+    "name": "Lori Diaz",
+    "company": "Safety Systems",
+    "email": "lori.diaz@safetysystems.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "qualified"
+  },
+  {
+    "id": "L089",
+    "name": "Bobby Hayes",
+    "company": "Procurement Plus",
+    "email": "bobby.hayes@procurementplus.com",
+    "source": "Cold Call",
+    "score": 70,
+    "status": "new"
+  },
+  {
+    "id": "L090",
+    "name": "Christine Myers",
+    "company": "Integration Services",
+    "email": "christine.myers@integrationservices.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "contacted"
+  },
+  {
+    "id": "L091",
+    "name": "George Ford",
+    "company": "Infrastructure Co",
+    "email": "george.ford@infrastructure.com",
+    "source": "Website",
+    "score": 79,
+    "status": "qualified"
+  },
+  {
+    "id": "L092",
+    "name": "Lisa Hamilton",
+    "company": "Communication Hub",
+    "email": "lisa.hamilton@communicationhub.com",
+    "source": "LinkedIn",
+    "score": 92,
+    "status": "qualified"
+  },
+  {
+    "id": "L093",
+    "name": "Edward Graham",
+    "company": "Performance Plus",
+    "email": "edward.graham@performanceplus.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "new"
+  },
+  {
+    "id": "L094",
+    "name": "Helen Sullivan",
+    "company": "Optimization Group",
+    "email": "helen.sullivan@optimizationgroup.com",
+    "source": "Cold Call",
+    "score": 73,
+    "status": "contacted"
+  },
+  {
+    "id": "L095",
+    "name": "Johnny Wallace",
+    "company": "Efficiency Co",
+    "email": "johnny.wallace@efficiency.com",
+    "source": "Trade Show",
+    "score": 85,
+    "status": "qualified"
+  },
+  {
+    "id": "L096",
+    "name": "Marie Woods",
+    "company": "Innovation Hub",
+    "email": "marie.woods@innovationhub.com",
+    "source": "Website",
+    "score": 78,
+    "status": "new"
+  },
+  {
+    "id": "L097",
+    "name": "Raymond Cole",
+    "company": "Technology Group",
+    "email": "raymond.cole@technologygroup.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "contacted"
+  },
+  {
+    "id": "L098",
+    "name": "Sandra West",
+    "company": "Development Hub",
+    "email": "sandra.west@developmenthub.com",
+    "source": "Referral",
+    "score": 91,
+    "status": "qualified"
+  },
+  {
+    "id": "L099",
+    "name": "Jeremy Jordan",
+    "company": "Solutions Pro",
+    "email": "jeremy.jordan@solutionspro.com",
+    "source": "Cold Call",
+    "score": 67,
+    "status": "new"
+  },
+  {
+    "id": "L100",
+    "name": "Linda Marshall",
+    "company": "Systems Plus",
+    "email": "linda.marshall@systemsplus.com",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "contacted"
+  },
+  {
+    "id": "L101",
+    "name": "Jose Patterson",
+    "company": "Service Center",
+    "email": "jose.patterson@servicecenter.com",
+    "source": "Website",
+    "score": 76,
+    "status": "qualified"
+  },
+  {
+    "id": "L102",
+    "name": "Barbara Watson",
+    "company": "Enterprise Solutions",
+    "email": "barbara.watson@enterprisesolutions.com",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L103",
+    "name": "Adam Fisher",
+    "company": "Platform Co",
+    "email": "adam.fisher@platform.com",
+    "source": "Referral",
+    "score": 82,
+    "status": "new"
+  },
+  {
+    "id": "L104",
+    "name": "Nancy Palmer",
+    "company": "Framework Inc",
+    "email": "nancy.palmer@framework.com",
+    "source": "Cold Call",
+    "score": 71,
+    "status": "contacted"
+  },
+  {
+    "id": "L105",
+    "name": "Jack Freeman",
+    "company": "Architecture Group",
+    "email": "jack.freeman@architecturegroup.com",
+    "source": "Trade Show",
+    "score": 90,
+    "status": "qualified"
+  },
+  {
+    "id": "L106",
+    "name": "Betty Stone",
+    "company": "Design Systems",
+    "email": "betty.stone@designsystems.com",
+    "source": "Website",
+    "score": 77,
+    "status": "new"
+  },
+  {
+    "id": "L107",
+    "name": "Terry Reid",
+    "company": "Implementation Co",
+    "email": "terry.reid@implementation.com",
+    "source": "LinkedIn",
+    "score": 85,
+    "status": "contacted"
+  },
+  {
+    "id": "L108",
+    "name": "Carolyn Day",
+    "company": "Delivery Plus",
+    "email": "carolyn.day@deliveryplus.com",
+    "source": "Referral",
+    "score": 89,
+    "status": "qualified"
+  },
+  {
+    "id": "L109",
+    "name": "Steve Marshall",
+    "company": "Execution Group",
+    "email": "steve.marshall@executiongroup.com",
+    "source": "Cold Call",
+    "score": 74,
+    "status": "new"
+  },
+  {
+    "id": "L110",
+    "name": "Robin Perry",
+    "company": "Launch Pad",
+    "email": "robin.perry@launchpad.com",
+    "source": "Trade Show",
+    "score": 86,
+    "status": "contacted"
+  },
+  {
+    "id": "L111",
+    "name": "Henry Burton",
+    "company": "Startup Hub",
+    "email": "henry.burton@startuphub.com",
+    "source": "Website",
+    "score": 80,
+    "status": "qualified"
+  },
+  {
+    "id": "L112",
+    "name": "Diana Porter",
+    "company": "Growth Co",
+    "email": "diana.porter@growth.com",
+    "source": "LinkedIn",
+    "score": 93,
+    "status": "qualified"
+  },
+  {
+    "id": "L113",
+    "name": "Roger Newman",
+    "company": "Scale Solutions",
+    "email": "roger.newman@scalesolutions.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "new"
+  },
+  {
+    "id": "L114",
+    "name": "Irene Fox",
+    "company": "Expansion Inc",
+    "email": "irene.fox@expansion.com",
+    "source": "Cold Call",
+    "score": 69,
+    "status": "contacted"
+  },
+  {
+    "id": "L115",
+    "name": "Walter Gibson",
+    "company": "Transform Group",
+    "email": "walter.gibson@transformgroup.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "qualified"
+  },
+  {
+    "id": "L116",
+    "name": "Kelly Mason",
+    "company": "Evolution Co",
+    "email": "kelly.mason@evolution.com",
+    "source": "Website",
+    "score": 78,
+    "status": "new"
+  },
+  {
+    "id": "L117",
+    "name": "Ralph Knight",
+    "company": "Revolution Inc",
+    "email": "ralph.knight@revolution.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "contacted"
+  },
+  {
+    "id": "L118",
+    "name": "Angela Wells",
+    "company": "Pioneer Solutions",
+    "email": "angela.wells@pioneersolutions.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "qualified"
+  },
+  {
+    "id": "L119",
+    "name": "Charles Bishop",
+    "company": "Breakthrough Co",
+    "email": "charles.bishop@breakthrough.com",
+    "source": "Cold Call",
+    "score": 75,
+    "status": "new"
+  },
+  {
+    "id": "L120",
+    "name": "Patricia Hunt",
+    "company": "Future Tech",
+    "email": "patricia.hunt@futuretech.com",
+    "source": "Trade Show",
+    "score": 94,
+    "status": "qualified"
   }
 ]

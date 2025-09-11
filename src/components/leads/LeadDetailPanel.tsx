@@ -277,16 +277,17 @@ export const LeadDetailPanel: React.FC<LeadDetailPanelProps> = ({
                   </div>
 
                   {/* Convert to Opportunity */}
-                  {!showConvertForm && lead.status === "qualified" && (
-                    <div className="border-t border-gray-200 pt-6">
-                      <Button
-                        onClick={() => setShowConvertForm(true)}
-                        className="w-full"
-                      >
-                        Convert to Opportunity
-                      </Button>
-                    </div>
-                  )}
+                  {!showConvertForm &&
+                    (lead.status === "qualified" || lead.status === "new") && (
+                      <div className="border-t border-gray-200 pt-6">
+                        <Button
+                          onClick={() => setShowConvertForm(true)}
+                          className="w-full"
+                        >
+                          Convert to Opportunity
+                        </Button>
+                      </div>
+                    )}
 
                   {showConvertForm && (
                     <div className="border-t border-gray-200 pt-6">
