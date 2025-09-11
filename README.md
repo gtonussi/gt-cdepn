@@ -14,7 +14,7 @@ A lightweight React application for managing leads and converting them to opport
 - **Error Handling**: Comprehensive error states and user feedback
 - **Loading States**: Smooth loading indicators throughout the app
 
-### Nice-to-Have Features ✅
+### Extra Features ✅
 
 - **Persistent Filters**: Filter and sort preferences saved to localStorage
 - **Optimistic Updates**: Immediate UI updates with rollback on failure simulation
