@@ -203,7 +203,7 @@ The application simulates real backend interactions:
 
 ## 📝 Development Notes
 
-This application was built frontend best practices:
+This application was built considering front-end best practices:
 
 - **Clean Architecture**: Clear separation between UI, business logic, and data
 - **Error Handling**: Comprehensive error management with user feedback
